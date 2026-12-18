@@ -196,6 +196,8 @@ export function generateStaticParams() {
 }
 
 import HtmlLangSetter from "@/components/HtmlLangSetter";
+import AnalyticsPrompt from "@/components/AnalyticsPrompt";
+import { legalCopy } from "@/i18n/legal";
 
 export default async function LocaleLayout({
   children,
@@ -213,6 +215,7 @@ export default async function LocaleLayout({
       <HtmlLangSetter htmlLang={htmlLang} />
       {children}
       <SiteFooter locale={htmlLang} />
+      <AnalyticsPrompt locale={htmlLang} storageError={legalCopy[htmlLang].cookies.failed} />
     </>
   );
 }
