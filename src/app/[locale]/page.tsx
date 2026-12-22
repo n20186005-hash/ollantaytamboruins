@@ -351,7 +351,7 @@ function Visiting() {
 }
 
 function Transportation() {
-  const { t } = useLang();
+  const { t, locale } = useLang();
 
   return (
     <section id="transportation" className="section">
@@ -434,6 +434,16 @@ function Transportation() {
 
         </div>
       </ScrollReveal>
+      {locale === "en" && (
+        <ScrollReveal>
+          <div className="transport-card tour-option">
+            <h3 className="transport-title">Optional guided Sacred Valley day trip from Cusco</h3>
+            <p className="transport-content">Explore Pisac and Ollantaytambo on a guided day trip. Options are offered with or without admission; check your chosen option before booking. You can also travel independently and purchase the Boleto Turístico separately.</p>
+            <a className="tour-option-link" href="https://www.viator.com/tours/Cusco/Sacred-Valley-Pisac-and-Ollantaytambo-Full-Day-Tour-from-Cusco/d937-5243CUSPIS?pid=P00339361&amp;mcid=42383&amp;medium=link&amp;campaign=ollantaytambo" rel="sponsored noopener noreferrer" target="_blank">View the Sacred Valley tour on Viator</a>
+            <p className="tour-option-disclosure">Affiliate link: we may earn a commission if you book, at no extra cost to you.</p>
+          </div>
+        </ScrollReveal>
+      )}
     </section>
   );
 }
