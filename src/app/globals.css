@@ -1382,3 +1382,11 @@ body {
   gap: .75rem;
   margin-top: .75rem;
 }
+
+/* Optional guided tour */
+.tour-option { margin-top: 2rem; }
+.tour-option-link { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; max-width: 100%; padding: 0.75rem 1.25rem; margin-top: 1rem; border-radius: 6px; background: #173d34; color: #fff; font-weight: 700; text-align: center; white-space: normal; overflow-wrap: anywhere; box-sizing: border-box; }
+.tour-option-link:hover { background: #24584a; color: #fff; }
+.tour-option-link:focus-visible { outline: 3px solid #b75b00; outline-offset: 3px; }
+.tour-option-disclosure { margin-top: 0.75rem; font-size: 0.875rem; line-height: 1.5; }
+@media (max-width: 600px) { .tour-option-link { display: flex; width: 100%; } }
